@@ -1,0 +1,22 @@
+//转换构造函数
+#include<iostream>
+using namespace std;
+class A{
+	int x;
+public:
+	A(int a):x(a){ }
+	int getx(){ return x; }
+}; 
+class B{
+	int y;
+public:
+	B(int b):y(b){ }
+	//B(A a){ y=a.getx();	}
+	int gety(){ return y; }
+}; 
+int main(){
+	A m(9);
+	B n(7);
+	B k(m);
+	cout<<k.gety();
+}
